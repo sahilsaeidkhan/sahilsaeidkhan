@@ -46,11 +46,6 @@ Deployed on AWS (EC2 + RDS with pgvector), with conversation memory stored in Po
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 
-## GitHub in numbers
-
-![Sahil's GitHub stats](https://github-readme-stats.vercel.app/api?username=sahilsaeidkhan&show_icons=true&theme=github_dark)
-![Most used languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sahilsaeidkhan&layout=compact&theme=github_dark)
-
 ## Connect
 
 [LinkedIn](https://www.linkedin.com/in/sahil-saeid-76407a325) · [sahilsaeid885@gmail.com](mailto:sahilsaeid885@gmail.com) · [X](https://x.com/SaeidSahil9064)
