@@ -16,7 +16,7 @@ Answers only from company documents, with sources. If the answer is not in the d
 
 Deployed on AWS (EC2 + RDS with pgvector), with conversation memory stored in Postgres, a self-verification step on every answer, and a full audit log. On a fixed 104-question test set: 75 fully correct, 0 invented.
 
-**[Try the live demo](http://15.207.89.240:8000/docs)** — ask it anything about the Notion help docs.
+**[Try the live demo](https://proofrag-frontend.vercel.app)** — ask it anything about the Notion help docs.
 
 ## Featured projects
 
