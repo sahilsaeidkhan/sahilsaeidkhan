@@ -6,7 +6,6 @@ I learn by building, not by watching tutorials. Everything on this page is a rea
 
 Location: Greater Noida, India
 
-**DSA:** 74 problems solved on [LeetCode](https://leetcode.com/u/SahilSKhan/), and counting.
 
 ## Currently building
 
@@ -28,7 +27,6 @@ Deployed on AWS (EC2 + RDS with pgvector), with conversation memory stored in Po
 
 **[FlagPilot](https://github.com/sahilsaeidkhan/flagpilot)** — AI agents working with feature flags. 24/24 tests passing.
 
-**[Preelock](https://github.com/Prashantpd7/Preelock)** — a local-first focus app. No account, no cloud. Tauri + TypeScript. Co-founded with Prashant Dwivedi.
 
 ## Stack
 
