@@ -1,5 +1,3 @@
-# Sahil Saeid
-
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=58A6FF&width=680&lines=AI%2FML+Engineer;I+build+systems+that+refuse+to+guess;Learning+in+public%2C+measuring+everything)](https://github.com/sahilsaeidkhan)
 
 I learn by building, not by watching tutorials. Everything on this page is a real project with real numbers, and where something failed, that is written down too.
